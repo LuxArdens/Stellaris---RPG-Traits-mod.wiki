@@ -1,3 +1,3 @@
 Welcome to the Stellaris---RPG-Traits-mod wiki!
 
-<Dump trait suggestions here>
+Please dump your trait suggestions here, for evaluation and processing.
