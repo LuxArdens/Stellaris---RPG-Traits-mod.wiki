@@ -1,0 +1,1 @@
+Can build gateways early and cheap, extremely slow FTL travel.
